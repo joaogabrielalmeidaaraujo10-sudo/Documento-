@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conexão Remota</title>
+<style>
+body {
+  background: #101010;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 50px 20px;
+}
+button {
+  background: #39ff14;
+  color: black;
+  border: 0;
+  padding: 16px 25px;
+  border-radius: 10px;
+  font-size: 17px;
+}
+</style>
+</head>
+<body>
+<h1>Conexão Remota</h1>
+<p>Conecte seu dispositivo com autorização.</p>
+<button onclick="alert('Para continuar, configure um aplicativo de acesso remoto autorizado.')">
+proximo 
+</button>
+</body>
+</html>
