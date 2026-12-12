@@ -29,5 +29,29 @@ button {
 <button onclick="alert('Página carregada!')">
 Carregar página
 </button>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
+import {
+  getDatabase,
+  ref,
+  push,
+  onChildAdded
+} from "https://www.gstatic.com/firebasejs/11.0.2/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBxtlJf5PkJa6P8J6OFP6ySJe84o_CVUxo",
+  authDomain: "continuar-25d5d.firebaseapp.com",
+  databaseURL: "https://continuar-25d5d-default-rtdb.firebaseio.com",
+  projectId: "continuar-25d5d",
+  storageBucket: "continuar-25d5d.firebasestorage.app",
+  messagingSenderId: "873764596158",
+  appId: "1:873764596158:web:8d6a1fe80e4fabea3731ef"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getDatabase(app);
+
+console.log("Firebase conectado!");
+</script>
 </body>
 </html>
