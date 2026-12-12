@@ -29,7 +29,13 @@ button {
 <button onclick="alert('Página carregada!')">
 Carregar página
 </button>
-<script type="module">
+<div id="conexao">
+  <h3>Conexão entre celulares</h3>
+  <input id="sala" placeholder="Código da sala">
+  <button id="entrar" type="button">Entrar na sala</button>
+  <p id="status">Aguardando conexão</p>
+</div>
+  <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
 import {
   getDatabase,
