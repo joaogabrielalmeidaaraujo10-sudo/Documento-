@@ -43,7 +43,7 @@ import {
   push,
   onChildAdded
 } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-database.js";
-
+import { getAuth, signInAnonymously } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
 const firebaseConfig = {
   apiKey: "AIzaSyBxtlJf5PkJa6P8J6OFP6ySJe84o_CVUxo",
   authDomain: "continuar-25d5d.firebaseapp.com",
@@ -55,7 +55,16 @@ const firebaseConfig = {
 };
 
 const app = initializeApp(firebaseConfig);
-const db = getDatabase(app);
+const auth = getAuth(app);
+  signInAnonymously(auth)
+  .then(() => {
+    document.getElementById("status").textContent = "Autenticado!";
+  })
+  .catch((erro) => {
+    document.getElementById("status").textContent = "Erro na autenticação";
+    console.error(erro);
+  });
+    const db = getDatabase(app);
 console.log("Firebase conectado!");
 </script>
 </body>
